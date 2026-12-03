@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>AI 로사쌤의 화보·광고 프롬프트북</title>
 <meta name="robots" content="noindex, nofollow, noarchive">
-<meta name="description" content="사진 한 장으로 완성하는 화보·광고 프롬프트 1101장면. 인물 화보부터 제품 광고, 영상까지 복사해 바로 쓰세요.">
+<meta name="description" content="사진 한 장으로 완성하는 화보·광고 프롬프트 1201장면. 인물 화보부터 제품 광고, 영상까지 복사해 바로 쓰세요.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700&display=swap">
 <style>
 /* 레이아웃: 어두운 갤러리 벽에 초상화를 건 화보집. 목록은 이미지와 복사 버튼만, 프롬프트는 상세 보기에서. */
@@ -167,7 +167,7 @@ footer .wrap { padding-block:22px 34px; border-top:1px solid var(--line); text-a
   <div class="lockfoot">© AI 로사쌤 · 무단 배포 금지</div>
 </form></div>
 <header><div class="wrap">
-  <p class="eyebrow">AI Prompt Book · 1101</p>
+  <p class="eyebrow">AI Prompt Book · 1201</p>
   <h1>AI 로사쌤의 화보·광고 프롬프트북</h1>
   <p class="lead" id="lead"></p>
   <div class="by"><b>AI 로사쌤</b><i>·</i>AI네트워크마케팅연구소<i>·</i>지쿱 파트너스<i>·</i>지쿱 AI 대학교</div>
@@ -185,7 +185,7 @@ footer .wrap { padding-block:22px 34px; border-top:1px solid var(--line); text-a
 </main>
 <footer><div class="wrap"><div class="mark">AI 로사쌤의 화보·광고 프롬프트북</div>AI네트워크마케팅연구소 · 지쿱 파트너스 · 지쿱 AI 대학교<br>© AI 로사쌤 · 무단 배포 금지</div></footer>
 <div class="veil" id="veil" hidden><div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="dtitle"></div></div>
-<script src="prompts.enc.js?v=fix7"></script>
+<script src="prompts.enc.js?v=g0"></script>
 <script>
 function boot(ITEMS, BOOKDATA) {
 const LINK = "https://aigcoop.github.io/promptbook_king/";
@@ -208,8 +208,8 @@ const BOOKS = {
          { k:"f", who:"여성", name:x.ft, text:x.fp, thumb:x.fi, full:x.fi ? `img/full/f${pad(x.no)}.jpg` : "", short:"여성 복사" },
          ...(x.mp ? [{ k:"m", who:"남성", name:x.mt, text:x.mp, thumb:x.mi, full:x.mi ? `img/full/m${pad(x.no)}.jpg` : "", short:"남성 복사" }] : []) ] })) }
 };
-const GROUP = { f:"인물 화보", m:"인물 화보", s:"인물 화보", w:"인물 화보", e:"인물 화보", x:"제품 광고", a:"제품 광고", c:"제품 광고", z:"제품 광고", h:"제품 광고" };
-const FILE = { f:"profile", m:"scene", s:"season", w:"yearend", e:"senior", x:"mix", a:"product", c:"character-product", z:"real-animal-product", h:"people-product" };
+const GROUP = { f:"인물 화보", m:"인물 화보", s:"인물 화보", w:"인물 화보", e:"인물 화보", g:"인물 화보", x:"제품 광고", a:"제품 광고", c:"제품 광고", z:"제품 광고", h:"제품 광고" };
+const FILE = { f:"profile", m:"scene", s:"season", w:"yearend", e:"senior", g:"fruit", x:"mix", a:"product", c:"character-product", z:"real-animal-product", h:"people-product" };
 Object.keys(BOOKDATA).forEach(key => {
   const D = BOOKDATA[key];
   const list = D.list.map(x => {
