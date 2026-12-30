@@ -220,7 +220,7 @@ DATA.meta.forEach(([k, slug, g]) => { GROUP[k] = g; FILE[k] = slug; });
 Object.keys(BOOKDATA).forEach(key => {
   const D = BOOKDATA[key];
   const list = D.list.map(x => {
-    const img = x.ni ? "" : `img/${key}/${pad(x.no, 3)}.jpg`, vid = x.v ? `video/${key}${pad(x.no, 3)}.mp4` : "";
+    const img = x.ni ? "" : `img/${key}/${pad(x.no, 3)}.jpg?v=3`, vid = x.v ? `video/${key}${pad(x.no, 3)}.mp4` : "";
     const two = x.p.length > 1;
     const parts = x.p.map((p, i) => {
       const isVid = two ? i === 1 : /^영상/.test(p[0]);
